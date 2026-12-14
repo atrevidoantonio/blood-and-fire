@@ -187,7 +187,7 @@ body {
 /* Main Page: Chronology */
 .spine {
   position: relative;
-  padding: 1rem 0 4.75rem;
+  padding: 1rem 0 2rem;
   margin-bottom: 1.5rem;
 }
 
@@ -266,7 +266,7 @@ body {
 
 .spine-events {
   position: relative;
-  height: 2rem;
+  height: 7rem;
   margin-top: 0.4rem;
 }
 
@@ -280,10 +280,20 @@ body {
   line-height: 1.35;
   color: var(--ink-muted);
   white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+a.spine-event:hover {
+  color: var(--accent);
 }
 
 .spine-event-low {
   top: 2.4rem;
+}
+
+.spine-event-lower {
+  top: 4.8rem;
 }
 
 /* Main Page: Works Catalogue */
@@ -602,7 +612,8 @@ body {
   }
 
   .spine-event,
-  .spine-event-low {
+  .spine-event-low,
+  .spine-event-lower {
     position: static;
     display: block;
     margin-bottom: 0.6rem;
@@ -705,19 +716,6 @@ body {
 }
 
 /* Epigraph and closing */
-.epigraph {
-  margin: 1.75rem 0 0;
-  max-width: 640px;
-}
-
-.epigraph p {
-  font-style: italic;
-  font-size: 1.12rem;
-  line-height: 1.5;
-  color: #d6d0c4;
-}
-
-.epigraph cite,
 .closing-quote cite {
   display: block;
   margin-top: 0.5rem;
@@ -746,4 +744,22 @@ body {
 .closing-quote cite {
   margin-top: 1.25rem;
   font-size: 0.85rem;
+}
+
+.title-sub {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: 0.48em;
+  line-height: 1.2;
+  letter-spacing: -0.005em;
+  color: #bdb6a9;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
