@@ -1,6 +1,7 @@
 [
   { "key": "military", "label": "Military campaigns" },
   { "key": "treaties", "label": "Treaties and chronology" },
+  { "key": "ideology", "label": "Policy and ideology" },
   { "key": "assimilation", "label": "Boarding schools" },
   { "key": "infrastructure", "label": "Land and water projects" }
 ]
