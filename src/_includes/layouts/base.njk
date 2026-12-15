@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="format-detection" content="telephone=no, address=no, date=no, email=no" />
+  <title>{% if pageTitle %}{{ pageTitle }} | {% endif %}{{ site.title }}: {{ site.subtitle }}</title>
+  <meta name="description" content="{{ description or site.description }}" />
+  <link rel="icon" href="data:," />
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="{% if pageTitle %}{{ pageTitle }} | {% endif %}{{ site.title }}" />
+  <meta property="og:description" content="{{ description or site.description }}" />
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+  <meta property="og:image" content="{{ site.url }}/assets/img/fort-laramie-1868.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Roboto:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
+</head>
+<body class="{{ bodyClass }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header{% if headerLight %} site-header-light{% endif %}">
+    <div class="wrapper site-header-inner">
+      <a href="/" class="site-wordmark">{{ site.title }}</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="/#chronology">Chronology</a>
+        <a href="/#search">Search</a>
+        <a href="/#works">Works</a>
+        <a href="/#writing">Writing</a>
+        <a href="/#sources">Sources</a>
+        <a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
+      </nav>
+    </div>
+  </header>
+
+  {{ content | safe }}
+
+  <footer class="site-footer">
+    {% if closingQuote %}
+    <div class="wrapper closing">
+      <blockquote class="closing-quote">
+        <p>&ldquo;We have given you nearly all our lands, and if we had any more land to give we would be very glad to give it. We have nothing more. We are driven into a very little island.&rdquo;</p>
+        <cite>Maȟpíya Lúta (Red Cloud), Oglala Lakota, address at Cooper Union, New York, 1870</cite>
+      </blockquote>
+    </div>
+    {% endif %}
+
+    <div class="wrapper footer-grid">
+      <div class="footer-masthead">
+        <a href="/" class="footer-title">{{ site.title }}</a>
+        <p class="footer-subtitle">{{ site.subtitle }}</p>
+        <p class="footer-description">{{ site.description }}</p>
+      </div>
+
+      <div class="footer-column">
+        <h2>The Works</h2>
+        <ul>
+          {% for project in projects %}
+          <li><a href="{{ project.href }}">{{ project.shortTitle }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h2>On This Site</h2>
+        <ul>
+          <li><a href="/#chronology">Chronology</a></li>
+          <li><a href="/#search">Search the Record</a></li>
+          <li><a href="/#writing">Writing</a></li>
+          <li><a href="/#sources">Sources</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="{{ site.substack }}">A Defunct Economist</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column footer-cite">
+        <h2>Cite This Collection</h2>
+        <p>Anthony Pérez Eisenbarth, <em>{{ site.title }}: {{ site.subtitle }}</em> ({{ site.year }}), {{ site.url | replace("https://", "") }}.</p>
+        <p>Each work carries its own sources and method notes. Code is published under the GNU General Public License, version 3; the data remain under the terms of their original publishers.</p>
+      </div>
+    </div>
+
+    <div class="wrapper footer-base">
+      <span>Updated {{ site.builtLabel }}</span>
+      <span>Set in EB Garamond and Roboto</span>
+      <a href="https://github.com/atrevidoantonio">Code and data on GitHub</a>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+[
+  {
+    "key": "wars",
+    "title": "America’s Longest War: The United States Against Indigenous Nations, 1778–1911",
+    "shortTitle": "America’s Longest War",
+    "start": 1778,
+    "end": 1911,
+    "years": "1778–1911",
+    "category": "military",
+    "categoryLabel": "Military Expropriation & State Violence",
+    "href": "https://atrevidoantonio.github.io/indian-wars-history/",
+    "image": "https://atrevidoantonio.github.io/indian-wars-history/og.png",
+    "featured": true,
+    "description": "Maps at least 2,171 battles, skirmishes, and other engagements fought by the U.S. Army, volunteers, militia, and settlers against Indigenous nations, alongside continental U.S. Army forts, camps, posts, and barracks."
+  },
+  {
+    "key": "treaties",
+    "title": "Treaties with Indigenous Nations, 1784–1911",
+    "shortTitle": "Treaties with Indigenous Nations",
+    "start": 1784,
+    "end": 1911,
+    "years": "1784–1911",
+    "category": "treaties",
+    "categoryLabel": "Legal Expropriation & Land Cession",
+    "href": "https://atrevidoantonio.github.io/indian-treaty-history/#overview",
+    "image": "https://atrevidoantonio.github.io/indian-treaty-history/og.png",
+    "description": "Records the 595 treaties and agreements signed between 1784 and 1911 through which the United States took more than 1.5 billion acres from Indigenous nations—pairing full treaty texts and archival scans with mapped cession tracts, promised payments, and later overriding statutes and executive orders."
+  },
+  {
+    "key": "timeline",
+    "title": "A Timeline of the Indian Problem",
+    "shortTitle": "A Timeline of the Indian Problem",
+    "start": 1784,
+    "end": 1911,
+    "years": "1784–1911",
+    "category": "treaties",
+    "categoryLabel": "Chronology of Dispossession",
+    "href": "https://atrevidoantonio.github.io/indian-treaty-timeline/",
+    "image": "https://atrevidoantonio.github.io/indian-treaty-timeline/og.png",
+    "description": "Traces the progression from ratified treaty-making—365 treaties between 1784 and 1868 taking 1.60 billion acres at a typical stated payment of 1.8 cents per acre—to the 1871 abolition of treaty-making, escalating military campaigns, allotment, and forced assimilation, accompanied by primary policy texts."
+  },
+  {
+    "key": "schools",
+    "title": "Indian Boarding Schools in the United States",
+    "shortTitle": "Indian Boarding Schools",
+    "start": 1828,
+    "end": 1970,
+    "years": "1828–1970",
+    "category": "assimilation",
+    "categoryLabel": "Coercive Assimilation & Cultural Destruction",
+    "href": "https://atrevidoantonio.github.io/indian-boarding-schools/#overview",
+    "image": "https://atrevidoantonio.github.io/indian-boarding-schools/og.png",
+    "description": "Maps 521 federal and church-operated Indian boarding schools across the United States, recording institutional operators, years of operation, Interior Department school histories, and at least 3,104 documented deaths of Native children between 1828 and 1970."
+  },
+  {
+    "key": "larceny",
+    "title": "Legalized Larceny: The Taking of Indian Land and Water",
+    "shortTitle": "Legalized Larceny",
+    "start": 1944,
+    "end": null,
+    "years": "1944–present",
+    "category": "infrastructure",
+    "categoryLabel": "Infrastructure & Continuing Dispossession",
+    "href": "https://atrevidoantonio.github.io/baaja/",
+    "image": "https://atrevidoantonio.github.io/baaja/og.png",
+    "description": "Maps the ongoing dispossession of Indigenous nations through dams, mines, pipelines, and monuments on Indian land, from the Pick-Sloan reservoirs and the Dakota Access Pipeline to Oak Flat, and what the BAAJA permitting law takes from them."
+  }
+]
