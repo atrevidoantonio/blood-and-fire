@@ -141,8 +141,8 @@ strong, b { font-weight: 500; }
 .introduction { padding-top: var(--section-space); }
 
 .introduction-text {
-  margin: 0; max-width: 40ch;
-  font-size: clamp(1.45rem, 2.35vw, 2.05rem); line-height: 1.38; letter-spacing: -0.004em;
+  margin: 0; max-width: 48ch;
+  font-size: clamp(1.3rem, 1.9vw, 1.62rem); line-height: 1.45; letter-spacing: -0.004em;
   color: var(--ink);
 }
 
@@ -340,15 +340,12 @@ strong, b { font-weight: 500; }
 
 /* Writing */
 
-.essay-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem clamp(1.75rem, 3.5vw, 3.25rem); }
+.essay-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1.8rem; }
 
-.essay { padding: clamp(1.4rem, 2.4vw, 2rem); background: var(--limestone); transition: background 0.2s ease; }
-.essay:hover { background: var(--limestone-hover); }
 .essay-title { font-size: 1.55rem; line-height: 1.2; }
-.essay-title a { text-decoration: none; }
+.essay-title a { text-decoration: none; transition: color 0.2s ease; }
 .essay-title a:hover { color: var(--oxblood); }
-.essay-dek { margin: 0.5rem 0 0; font-style: italic; color: var(--graphite); }
-.essay-publication { margin: 1.1rem 0 0; font-style: italic; font-family: var(--sans); font-size: 0.78rem; color: var(--muted); }
+.essay-dek { margin: 0.35rem 0 0; color: var(--graphite); }
 
 /* Sources */
 
@@ -470,7 +467,7 @@ strong, b { font-weight: 500; }
 @media (max-width: 680px) {
   body { font-size: 1rem; }
   .figures { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
-  .works-grid, .essay-list, .footer-grid { grid-template-columns: minmax(0, 1fr); }
+  .works-grid, .footer-grid { grid-template-columns: minmax(0, 1fr); }
   .site-wordmark { font-size: 1.12rem; white-space: normal; }
   .dated-list li { grid-template-columns: 3.2rem minmax(0, 1fr); }
 }

@@ -21,7 +21,7 @@ bodyClass: home
 
 <main id="main">
   <section class="wrapper introduction" aria-label="Introduction">
-    <p class="introduction-text">The United States government drove the primitive accumulation and bloody expropriation of the native population that built the modern Union. This was carried out through the abrogation of treaties, forced removals, ruthless military campaigns, and brutal coercive assimilation policies. These works present them together as interconnected instruments of state coercion.</p>
+    <p class="introduction-text">The American frontier is traditionally conceived as &ldquo;the meeting point between savagery and civilization,&rdquo; with the American expansion led by pioneering settlers seeking the freedoms that only the United States could provide. And yet ultimately what only appears to be the hard work of the industrious, rough and rugged individual of American mythology, was the product of an organized and national effort. Settlers were the beneficiaries of a massive political and military operation that made the land ready for them.</p>
   </section>
 
   <section class="wrapper figures" aria-label="The record in figures">
@@ -85,7 +85,7 @@ bodyClass: home
   <section class="section search-section" id="search">
     <div class="wrapper">
       <header class="section-head">
-        <h2>Search the Record</h2>
+        <h2>Search Records</h2>
         <p class="section-dek">Engagements, treaties, land cessions, boarding schools and land and water cases, searchable by nation, place or state.</p>
       </header>
 
@@ -131,15 +131,13 @@ bodyClass: home
   <section class="section writing" id="writing">
     <div class="wrapper split">
       <header class="section-head">
-        <h2>Writing</h2>
-        <p class="section-dek">Essays on the record, from <a href="{{ site.substack }}">A Defunct Economist</a>.</p>
+        <h2>Associated Writing</h2>
       </header>
       <ul class="essay-list">
         {% for essay in writing %}
         <li class="essay">
           <h3 class="essay-title"><a href="{{ essay.href }}">&ldquo;{{ essay.title }}&rdquo;</a></h3>
           <p class="essay-dek">{{ essay.dek }}</p>
-          <p class="essay-publication">{{ essay.publication }}</p>
         </li>
         {% endfor %}
       </ul>
