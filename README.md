@@ -1,6 +1,6 @@
 # Letters of Blood and Fire
 
-Source for [atrevidoantonio.github.io](https://atrevidoantonio.github.io), the hub for the data sites on the United States and Indigenous nations.
+Source for [Letters of Blood and Fire]([https://atrevidoantonio.github.io](https://bloodandfire.org/)), the hub for the data sites on the United States and Indigenous nations.
 
 Built with [Eleventy](https://www.11ty.dev/) and deployed to GitHub Pages by GitHub Actions on every push to `main` and weekly, so the search index stays current with the data sites.
 
