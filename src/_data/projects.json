@@ -66,6 +66,19 @@
     "description": "Maps 521 federal and church-operated Indian boarding schools across the United States, recording institutional operators, years of operation, Interior Department school histories, and at least 3,104 documented deaths of Native children between 1828 and 1970."
   },
   {
+    "key": "bison",
+    "title": "The Bison, the Frontier and the Railroad, 1830–1890",
+    "shortTitle": "The Bison, the Frontier and the Railroad",
+    "start": 1830,
+    "end": 1890,
+    "years": "1830–1890",
+    "category": "infrastructure",
+    "categoryLabel": "Railroads & the Destruction of the Bison",
+    "href": "https://atrevidoantonio.github.io/buffalo-frontier/",
+    "image": "https://atrevidoantonio.github.io/buffalo-frontier/og.png",
+    "description": "Maps the retreat of the bison from their original range to the 635 wild, unprotected animals William T. Hornaday counted on January 1, 1889, against the advancing frontier line, 151,370 miles of railroad track operating by 1890, and at least 2,099 engagements fought against Indigenous nations since 1830."
+  },
+  {
     "key": "larceny",
     "title": "Legalized Larceny: The Taking of Indian Land and Water",
     "shortTitle": "Legalized Larceny",
