@@ -40,33 +40,77 @@ bodyClass: home
         <p class="section-dek">The span of each work, with the statutes and rulings that marked the period. Select a marker to read it.</p>
       </header>
 
-      <div class="spine">
+      {% set selectedX = 0 %}
+      {% for landmark in landmarks %}{% if landmark.selected %}{% set selectedX = landmark.year | timelinePercent %}{% endif %}{% endfor %}
+
+      <div class="spine" style="--selected-x: {{ selectedX }}%;">
         <div class="spine-rows">
+          <div class="spine-cursor-layer" aria-hidden="true">
+            <div class="spine-cursor-lane">
+              <span class="spine-cursor"></span>
+            </div>
+          </div>
+
           {% for project in projects %}
           {% set projectEnd = project.end or timeline.lastYear %}
           {% set left = project.start | timelinePercent %}
-          <a class="spine-row{% if left > 55 %} spine-row-end{% endif %}" data-start="{{ project.start }}" data-end="{{ projectEnd }}" href="{{ project.href }}" style="--start: {{ left }}%; --width: {{ (projectEnd | timelinePercent) - left }}%;">
-            <span class="spine-label">{{ project.shortTitle }} <span class="spine-years">{{ project.years }}</span></span>
-            <span class="spine-track"><span class="spine-bar"></span></span>
+          <a class="spine-row" data-start="{{ project.start }}" data-end="{{ projectEnd }}" href="{{ project.href }}" style="--start: {{ left }}%; --width: {{ (projectEnd | timelinePercent) - left }}%;">
+            <span class="spine-label">
+              <em class="spine-title">{{ project.shortTitle }}</em>
+              <span class="spine-years">{{ project.years }}</span>
+            </span>
+            <span class="spine-track">
+              <span class="spine-bar"></span>
+              <span class="spine-pip" aria-hidden="true"></span>
+            </span>
           </a>
           {% endfor %}
         </div>
 
-        <div class="spine-axis" aria-hidden="true">
-          {% for tick in timeline.ticks %}
-          <span class="spine-tick{% if tick.major %} spine-tick-major{% endif %}" style="left: {{ tick.year | timelinePercent }}%;">{% if tick.major %}{{ tick.year }}{% endif %}</span>
-          {% endfor %}
+        <div class="spine-axis-row">
+          <div class="spine-axis">
+            <div class="spine-ticks" aria-hidden="true">
+              {% for tick in timeline.ticks %}
+              <span class="spine-tick{% if tick.major %} spine-tick-major{% endif %}" style="left: {{ tick.year | timelinePercent }}%;">{% if tick.major %}{{ tick.year }}{% endif %}</span>
+              {% endfor %}
+            </div>
+
+            <div class="spine-pins">
+              {% for landmark in landmarks %}
+              {% set pos = landmark.year | timelinePercent %}
+              <button
+                type="button"
+                class="spine-pin{% if landmark.selected %} is-selected{% endif %}"
+                data-index="{{ loop.index0 }}"
+                data-pos="{{ pos }}"
+                style="left: {{ pos }}%;"
+                aria-label="{{ landmark.year }}: {{ landmark.title }}"
+                aria-pressed="{{ 'true' if landmark.selected else 'false' }}"
+              ></button>
+              {% endfor %}
+            </div>
+          </div>
         </div>
 
-        <div class="spine-events">
+        <div class="spine-events" role="group" aria-label="Statutes and rulings">
           {% for landmark in landmarks %}
-          <div class="spine-event-wrap spine-event-row-{{ landmark.row }}{% if landmark.selected %} is-selected{% endif %}" style="left: {{ landmark.year | timelinePercent }}%;">
-            <span class="spine-event-line" aria-hidden="true"></span>
-            <button type="button" class="spine-event" data-year="{{ landmark.year }}" data-title="{{ landmark.title }}" data-italic="{{ 'true' if landmark.italic else 'false' }}" data-citation="{{ landmark.citation }}" data-href="{{ landmark.href }}" data-summary="{{ landmark.summary }}">
-              <strong>{{ landmark.year }}</strong>
-              <span>{% if landmark.italic %}<em>{{ landmark.title }}</em>{% else %}{{ landmark.title }}{% endif %}</span>
-            </button>
-          </div>
+          {% set pos = landmark.year | timelinePercent %}
+          <button
+            type="button"
+            class="spine-event{% if landmark.selected %} is-selected{% endif %}"
+            data-index="{{ loop.index0 }}"
+            data-pos="{{ pos }}"
+            data-year="{{ landmark.year }}"
+            data-title="{{ landmark.title }}"
+            data-italic="{{ 'true' if landmark.italic else 'false' }}"
+            data-citation="{{ landmark.citation }}"
+            data-href="{{ landmark.href }}"
+            data-summary="{{ landmark.summary }}"
+            aria-pressed="{{ 'true' if landmark.selected else 'false' }}"
+          >
+            <strong>{{ landmark.year }}</strong>
+            <span class="spine-event-title">{% if landmark.italic %}<em>{{ landmark.title }}</em>{% else %}{{ landmark.title }}{% endif %}</span>
+          </button>
           {% endfor %}
         </div>
       </div>
@@ -74,7 +118,7 @@ bodyClass: home
       {% for landmark in landmarks %}{% if landmark.selected %}
       <div class="landmark" aria-live="polite">
         <p class="landmark-meta"><span class="landmark-year">{{ landmark.year }}</span> <span class="landmark-citation">{{ landmark.citation }}</span></p>
-        <h3 class="landmark-title">{{ landmark.title }}</h3>
+        <h3 class="landmark-title">{% if landmark.italic %}<em>{{ landmark.title }}</em>{% else %}{{ landmark.title }}{% endif %}</h3>
         <p class="landmark-summary">{{ landmark.summary }}</p>
         <a class="landmark-link" href="{{ landmark.href }}" target="_blank" rel="noopener">Primary text (PDF)</a>
       </div>

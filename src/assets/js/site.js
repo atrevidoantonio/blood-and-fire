@@ -18,24 +18,39 @@
 
   /* Chronology */
 
+  var spine = document.querySelector(".spine");
   var landmark = document.querySelector(".landmark");
-  var eventWraps = Array.prototype.slice.call(document.querySelectorAll(".spine-event-wrap"));
+  var spineRows = Array.prototype.slice.call(document.querySelectorAll(".spine-row"));
+  var spinePins = Array.prototype.slice.call(document.querySelectorAll(".spine-pin"));
+  var spineEvents = Array.prototype.slice.call(document.querySelectorAll(".spine-event"));
 
-  function placeEvents() {
-    var container = document.querySelector(".spine-events");
-    if (!container) return;
-    var width = container.getBoundingClientRect().width;
-    eventWraps.forEach(function (wrap) {
-      wrap.classList.remove("flip");
-      var button = wrap.querySelector(".spine-event");
-      var left = wrap.offsetLeft;
-      if (left + button.offsetWidth > width) wrap.classList.add("flip");
+  function selectLandmark(index) {
+    var button = spineEvents[index];
+    if (!button || !spine) return;
+
+    var year = Number(button.dataset.year);
+    spine.style.setProperty("--selected-x", button.dataset.pos + "%");
+
+    spinePins.forEach(function (pin, i) {
+      var active = i === index;
+      pin.classList.toggle("is-selected", active);
+      pin.setAttribute("aria-pressed", active ? "true" : "false");
     });
-  }
 
-  function selectLandmark(wrap) {
-    var button = wrap.querySelector(".spine-event");
-    eventWraps.forEach(function (other) { other.classList.toggle("is-selected", other === wrap); });
+    spineEvents.forEach(function (ev, i) {
+      var active = i === index;
+      ev.classList.toggle("is-selected", active);
+      ev.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+
+    spineRows.forEach(function (row) {
+      var start = Number(row.dataset.start);
+      var end = Number(row.dataset.end);
+      var spans = year >= start && year <= end;
+      row.classList.toggle("is-spanning", spans);
+      row.classList.toggle("is-outside", !spans);
+    });
+
     if (!landmark) return;
     var title = button.dataset.title;
     landmark.querySelector(".landmark-year").textContent = button.dataset.year;
@@ -53,12 +68,27 @@
     landmark.querySelector(".landmark-link").href = button.dataset.href;
   }
 
-  eventWraps.forEach(function (wrap) {
-    wrap.querySelector(".spine-event").addEventListener("click", function () { selectLandmark(wrap); });
+  function setHover(index, on) {
+    if (spinePins[index]) spinePins[index].classList.toggle("is-hovered", on);
+    if (spineEvents[index]) spineEvents[index].classList.toggle("is-hovered", on);
+  }
+
+  spineEvents.forEach(function (ev, i) {
+    ev.addEventListener("click", function () { selectLandmark(i); });
+    ev.addEventListener("mouseenter", function () { setHover(i, true); });
+    ev.addEventListener("mouseleave", function () { setHover(i, false); });
   });
-  placeEvents();
-  window.addEventListener("resize", placeEvents);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeEvents);
+
+  spinePins.forEach(function (pin, i) {
+    pin.addEventListener("click", function () { selectLandmark(i); });
+    pin.addEventListener("mouseenter", function () { setHover(i, true); });
+    pin.addEventListener("mouseleave", function () { setHover(i, false); });
+  });
+
+  if (spineEvents.length) {
+    var initial = spineEvents.findIndex(function (ev) { return ev.classList.contains("is-selected"); });
+    selectLandmark(initial === -1 ? 0 : initial);
+  }
 
   /* Works filter */
 
@@ -148,7 +178,7 @@
   var lastQuery = "";
 
   function normalize(text) {
-    return String(text || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
+    return String(text || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
       .replace(/[’‘`]/g, "'").replace(/[^a-z0-9' -]+/g, " ").replace(/\s+/g, " ").trim();
   }
 

@@ -50,7 +50,7 @@
     "categoryLabel": "Ideology & Official Rhetoric",
     "href": "https://atrevidoantonio.github.io/commissioner-reports-nlp/app/",
     "image": "https://atrevidoantonio.github.io/commissioner-reports-nlp/app/og.png",
-    "description": "A text explorer for the 104 annual reports of the Commissioner of Indian Affairs, 2.5 million words of Commissioner prose, with word frequencies, phrases, distinctive vocabulary, collocates, a topic model and a concordance, and a measure of dehumanizing rhetoric that rises from about 35 per 10,000 words in the 1830s and 1840s to 66 in the 1850s and falls to 9 by the 1930s."
+    "description": "A text explorer for the 104 annual reports of the Commissioner of Indian Affairs, 2.4 million words of Commissioner prose, with word frequencies, phrases, distinctive vocabulary, collocates, a topic model and a concordance, and a measure of dehumanizing rhetoric that rises from about 35 per 10,000 words in the 1830s and 1840s to 66 in the 1850s and falls to 9 by the 1930s."
   },
   {
     "key": "schools",
