@@ -17,7 +17,7 @@
   --oxblood-light: #D4554C;
 
   --serif: "EB Garamond", Garamond, "Times New Roman", serif;
-  --sans: "Roboto", "Helvetica Neue", Arial, sans-serif;
+  --sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
 
   --page: 1360px;
   --gutter: clamp(1.25rem, 4vw, 3.5rem);

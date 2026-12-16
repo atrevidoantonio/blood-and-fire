@@ -7,7 +7,7 @@ photograph = repository / "src" / "assets" / "img" / "fort-laramie-1868.jpg"
 output_path = repository / "src" / "assets" / "img" / "og.png"
 
 page = f"""<!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;1,400&family=Roboto:wght@400&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;1,400&family=IBM+Plex+Sans:wght@400&display=block" rel="stylesheet">
 <style>
 html,body{{margin:0;width:2400px;height:1260px;background:#141210;overflow:hidden}}
 .title{{position:absolute;left:128px;top:104px;width:1700px;font:400 168px/0.98 'EB Garamond',Georgia,serif;letter-spacing:-.018em;color:#F4EFE6}}
