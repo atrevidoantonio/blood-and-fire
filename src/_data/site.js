@@ -3,7 +3,7 @@ const built = new Date();
 export default {
   title: "Letters of Blood and Fire",
   subtitle: "The Bloody Foundations of America",
-  url: "https://atrevidoantonio.github.io",
+  url: "https://bloodandfire.org",
   description:
     "Interactive maps, timelines, visuals, and primary records detailing the invasion of Indigenous lands by Europeans and their descendants.",
   built,
