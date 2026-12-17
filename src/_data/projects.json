@@ -8,8 +8,8 @@
     "years": "1778–1911",
     "category": "military",
     "categoryLabel": "Military Expropriation & State Violence",
-    "href": "https://atrevidoantonio.github.io/indian-wars-history/",
-    "image": "https://atrevidoantonio.github.io/indian-wars-history/og.png",
+    "href": "https://wars.bloodandfire.org/",
+    "image": "https://wars.bloodandfire.org/og.png",
     "featured": true,
     "description": "Maps at least 2,171 battles, skirmishes, and other engagements fought by the U.S. Army, volunteers, militia, and settlers against Indigenous nations, alongside continental U.S. Army forts, camps, posts, and barracks."
   },
@@ -22,8 +22,8 @@
     "years": "1784–1911",
     "category": "treaties",
     "categoryLabel": "Legal Expropriation & Land Cession",
-    "href": "https://atrevidoantonio.github.io/indian-treaty-history/#overview",
-    "image": "https://atrevidoantonio.github.io/indian-treaty-history/og.png",
+    "href": "https://treaties.bloodandfire.org/#overview",
+    "image": "https://treaties.bloodandfire.org/og.png",
     "description": "Records the 595 treaties and agreements signed between 1784 and 1911 through which the United States took more than 1.5 billion acres from Indigenous nations—pairing full treaty texts and archival scans with mapped cession tracts, promised payments, and later overriding statutes and executive orders."
   },
   {
@@ -35,8 +35,8 @@
     "years": "1784–1911",
     "category": "treaties",
     "categoryLabel": "Chronology of Dispossession",
-    "href": "https://atrevidoantonio.github.io/indian-treaty-timeline/",
-    "image": "https://atrevidoantonio.github.io/indian-treaty-timeline/og.png",
+    "href": "https://timeline.bloodandfire.org/",
+    "image": "https://timeline.bloodandfire.org/og.png",
     "description": "Traces the progression from ratified treaty-making—365 treaties between 1784 and 1868 taking 1.60 billion acres at a typical stated payment of 1.8 cents per acre—to the 1871 abolition of treaty-making, escalating military campaigns, allotment, and forced assimilation, accompanied by primary policy texts."
   },
   {
@@ -48,8 +48,8 @@
     "years": "1826–1932",
     "category": "ideology",
     "categoryLabel": "Ideology & Official Rhetoric",
-    "href": "https://atrevidoantonio.github.io/commissioner-reports-nlp/app/",
-    "image": "https://atrevidoantonio.github.io/commissioner-reports-nlp/app/og.png",
+    "href": "https://commissioner.bloodandfire.org/app/",
+    "image": "https://commissioner.bloodandfire.org/app/og.png",
     "description": "A text explorer for the 104 annual reports of the Commissioner of Indian Affairs, 2.4 million words of Commissioner prose, with word frequencies, phrases, distinctive vocabulary, collocates, a topic model and a concordance, and a measure of dehumanizing rhetoric that rises from about 35 per 10,000 words in the 1830s and 1840s to 66 in the 1850s and falls to 9 by the 1930s."
   },
   {
@@ -61,8 +61,8 @@
     "years": "1828–1970",
     "category": "assimilation",
     "categoryLabel": "Coercive Assimilation & Cultural Destruction",
-    "href": "https://atrevidoantonio.github.io/indian-boarding-schools/#overview",
-    "image": "https://atrevidoantonio.github.io/indian-boarding-schools/og.png",
+    "href": "https://schools.bloodandfire.org/#overview",
+    "image": "https://schools.bloodandfire.org/og.png",
     "description": "Maps 521 federal and church-operated Indian boarding schools across the United States, recording institutional operators, years of operation, Interior Department school histories, and at least 3,104 documented deaths of Native children between 1828 and 1970."
   },
   {
@@ -74,8 +74,8 @@
     "years": "1830–1890",
     "category": "infrastructure",
     "categoryLabel": "Railroads & the Destruction of the Bison",
-    "href": "https://atrevidoantonio.github.io/buffalo-frontier/",
-    "image": "https://atrevidoantonio.github.io/buffalo-frontier/og.png",
+    "href": "https://bison.bloodandfire.org/",
+    "image": "https://bison.bloodandfire.org/og.png",
     "description": "Maps the retreat of the bison from their original range to the 635 wild, unprotected animals William T. Hornaday counted on January 1, 1889, against the advancing frontier line, 151,370 miles of railroad track operating by 1890, and at least 2,099 engagements fought against Indigenous nations since 1830."
   },
   {
@@ -87,8 +87,8 @@
     "years": "1944–present",
     "category": "infrastructure",
     "categoryLabel": "Infrastructure & Continuing Dispossession",
-    "href": "https://atrevidoantonio.github.io/baaja/",
-    "image": "https://atrevidoantonio.github.io/baaja/og.png",
+    "href": "https://larceny.bloodandfire.org/",
+    "image": "https://larceny.bloodandfire.org/og.png",
     "description": "Maps the ongoing dispossession of Indigenous nations through dams, mines, pipelines, and monuments on Indian land, from the Pick-Sloan reservoirs and the Dakota Access Pipeline to Oak Flat, and what the BAAJA permitting law takes from them."
   }
 ]
